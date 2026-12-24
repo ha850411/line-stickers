@@ -1,0 +1,23 @@
+=== LINE 靜態貼圖（16 張）自動化規格驗證報告 ===
+main.png   | 240x240 | RGBA | dpi=72x72 |   84.4 KB | transp= 23100 | PASS
+tab.png    |  96x 74 | RGBA | dpi=72x72 |    7.8 KB | transp=  4209 | PASS
+01.png     | 348x320 | RGBA | dpi=72x72 |  120.0 KB | transp= 56673 | PASS
+02.png     | 320x320 | RGBA | dpi=72x72 |  130.8 KB | transp= 42500 | PASS
+03.png     | 358x320 | RGBA | dpi=72x72 |  110.5 KB | transp= 52650 | PASS
+04.png     | 262x320 | RGBA | dpi=72x72 |   95.6 KB | transp= 38740 | PASS
+05.png     | 346x320 | RGBA | dpi=72x72 |   97.2 KB | transp= 49874 | PASS
+06.png     | 324x320 | RGBA | dpi=72x72 |  113.7 KB | transp= 52955 | PASS
+07.png     | 290x320 | RGBA | dpi=72x72 |   97.9 KB | transp= 45135 | PASS
+08.png     | 316x320 | RGBA | dpi=72x72 |   77.5 KB | transp= 50384 | PASS
+09.png     | 330x320 | RGBA | dpi=72x72 |  112.8 KB | transp= 49502 | PASS
+10.png     | 316x320 | RGBA | dpi=72x72 |  117.1 KB | transp= 34055 | PASS
+11.png     | 350x320 | RGBA | dpi=72x72 |  117.4 KB | transp= 22211 | PASS
+12.png     | 316x320 | RGBA | dpi=72x72 |  103.2 KB | transp= 53882 | PASS
+13.png     | 344x320 | RGBA | dpi=72x72 |  112.6 KB | transp= 50702 | PASS
+14.png     | 308x320 | RGBA | dpi=72x72 |   93.8 KB | transp= 36887 | PASS
+15.png     | 326x320 | RGBA | dpi=72x72 |   99.8 KB | transp= 52032 | PASS
+16.png     | 354x320 | RGBA | dpi=72x72 |  118.9 KB | transp= 58195 | PASS
+
+ZIP: /Volumes/workspace/line-stickers/projects/cap-bro-humor/stickers.zip
+ZIP size: 1806.5 KB (< 60 MB) | CRC test: OK | Entries (18): main.png, tab.png, 01.png, 02.png, 03.png, 04.png, 05.png, 06.png, 07.png, 08.png, 09.png, 10.png, 11.png, 12.png, 13.png, 14.png, 15.png, 16.png
+OVERALL: ALL CHECKS PASSED
