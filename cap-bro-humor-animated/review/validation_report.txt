@@ -1,0 +1,19 @@
+PASS 01.png 270×270 910061 bytes 10 × 100ms × 3 = 3s
+PASS 02.png 314×270 931128 bytes 10 × 100ms × 3 = 3s
+PASS 03.png 296×270 787950 bytes 10 × 100ms × 3 = 3s
+PASS 04.png 309×270 781428 bytes 10 × 100ms × 3 = 3s
+PASS 05.png 309×270 837171 bytes 10 × 100ms × 3 = 3s
+PASS 06.png 311×270 864663 bytes 10 × 100ms × 3 = 3s
+PASS 07.png 295×270 696660 bytes 10 × 100ms × 3 = 3s
+PASS 08.png 308×270 795059 bytes 10 × 100ms × 3 = 3s
+PASS 09.png 318×270 747267 bytes 10 × 100ms × 3 = 3s
+PASS 10.png 270×270 505431 bytes 10 × 100ms × 3 = 3s
+PASS 11.png 270×270 649798 bytes 10 × 100ms × 3 = 3s
+PASS 12.png 289×270 710821 bytes 10 × 100ms × 3 = 3s
+PASS 13.png 305×270 855021 bytes 10 × 100ms × 3 = 3s
+PASS 14.png 270×270 638647 bytes 10 × 100ms × 3 = 3s
+PASS 15.png 271×270 601965 bytes 10 × 100ms × 3 = 3s
+PASS 16.png 304×270 794324 bytes 10 × 100ms × 3 = 3s
+PASS main.png 240×240 603293 bytes 10 × 100ms × 3 = 3s
+PASS tab.png 96×74 7190 bytes static
+PASS ZIP CRC, 18 root files, 12721598 bytes

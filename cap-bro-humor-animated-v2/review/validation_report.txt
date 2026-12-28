@@ -1,0 +1,23 @@
+LINE 動態貼圖驗收報告（cap-bro-humor-animated-v2）
+================================================================
+[PASS] main.png | 240x240 |  398.0KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] tab.png  | 96x74 |   10.4KB | APNG=False | frames= 1 | plays=None | loop=0ms | total=0ms | motion=False
+[PASS] 01.png   | 320x270 |  632.3KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 02.png   | 320x270 |  635.9KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 03.png   | 320x270 |  615.8KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 04.png   | 320x270 |  545.2KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 05.png   | 320x270 |  670.1KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 06.png   | 320x270 |  665.4KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[FAIL] 07.png: MISSING
+[FAIL] 08.png: MISSING
+[FAIL] 09.png: MISSING
+[FAIL] 10.png: MISSING
+[FAIL] 11.png: MISSING
+[FAIL] 12.png: MISSING
+[FAIL] 13.png: MISSING
+[FAIL] 14.png: MISSING
+[FAIL] 15.png: MISSING
+[FAIL] 16.png: MISSING
+================================================================
+ZIP: 尚未打包（需補齊 07.png～16.png 後再自動打包完整 18 檔 stickers.zip）
+SUMMARY: PARTIAL (8/18 PASS, 10 PENDING/FAILED)

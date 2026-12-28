@@ -1,0 +1,24 @@
+LINE 動態貼圖驗收報告（cap-bro-humor-animated-v3）
+================================================================
+[PASS] main.png | 240x240 |  398.0KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] tab.png  | 96x74 |   10.4KB | APNG=False | frames= 1 | plays=None | loop=0ms | total=0ms | motion=False
+[PASS] 01.png   | 320x270 |  632.3KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 02.png   | 320x270 |  635.9KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 03.png   | 320x270 |  615.8KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 04.png   | 320x270 |  545.2KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 05.png   | 320x270 |  670.1KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 06.png   | 320x270 |  665.4KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 07.png   | 320x270 |  565.2KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 08.png   | 320x270 |  558.0KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 09.png   | 320x270 |  589.4KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 10.png   | 320x270 |  531.9KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 11.png   | 320x270 |  564.9KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 12.png   | 320x270 |  523.4KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 13.png   | 320x270 |  568.4KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 14.png   | 320x270 |  541.8KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 15.png   | 320x270 |  526.6KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+[PASS] 16.png   | 320x270 |  577.2KB | APNG=True  | frames= 6 | plays=3    | loop=1000ms | total=3000ms | motion=True
+================================================================
+ZIP: stickers.zip | 9.49 MB (< 60 MB) | files=18 | bad_crc=None
+ZIP list: main.png, tab.png, 01.png, 02.png, 03.png, 04.png, 05.png, 06.png, 07.png, 08.png, 09.png, 10.png, 11.png, 12.png, 13.png, 14.png, 15.png, 16.png
+SUMMARY: ALL PASS (18/18)
