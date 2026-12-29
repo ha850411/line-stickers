@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1080" viewBox="0 0 320 270">
+  <defs><radialGradient id="film" cx=".43" cy=".36" r=".64">
+  <stop stop-color="#e9fcff" stop-opacity=".17"/><stop offset=".72" stop-color="#86d8ff" stop-opacity=".46"/><stop offset=".92" stop-color="#bcfaff" stop-opacity=".85"/><stop offset="1" stop-color="#82bced"/></radialGradient></defs>
+  <g transform="translate(143 132) rotate(-3) scale(0.55)">
+  <path d="M0 -3 C-15 -4 -21 -29 -53 -29 A40 40 0 1 0 -27 41 Q-17 31 -13 15 Q-11 7 0 3 Z" fill="url(#film)" stroke="#316597" stroke-width="3.5" stroke-opacity=".68"/>
+  <path d="M0 -3 C-15 -4 -21 -29 -53 -29 A40 40 0 1 0 -27 41 Q-17 31 -13 15 Q-11 7 0 3" fill="none" stroke="white" stroke-width="1.9"/>
+  <path d="M-82 1 Q-77 -15 -60 -19" stroke="white" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <circle cx="-83" cy="11" r="3.8" fill="white"/>
+  <path d="M-55 43 Q-39 44 -29 30" stroke="#fbebff" stroke-width="4" opacity=".88" stroke-linecap="round" fill="none"/>
+  </g></svg>
